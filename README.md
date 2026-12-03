@@ -1,13 +1,4 @@
-<div align="center">
 
-<img src="assets/app-icon/photocraft-1024.png" alt="PhotoPelangi Logo" width="140" />
-
-# PhotoPelangi
-
-**PhotoPelangi adalah PhotoShop dari [kiospelangi.com](https://kiospelangi.com)** — aplikasi pengolah gambar dan desain grafis berbasis Rust yang cepat, ringan, dan berjalan penuh secara offline.
-
-[![GitHub](https://img.shields.io/badge/GitHub-lutfipelangi%2Fphotopelangi-blue?logo=github)](https://github.com/lutfipelangi/photopelangi)
-[![Website](https://img.shields.io/badge/Website-kiospelangi.com-orange)](https://kiospelangi.com)
 
 </div>
 
