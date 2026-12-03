@@ -1,17 +1,6 @@
 
 
-</div>
 
----
-
-### Fitur Utama
-- **Editing Lengkap:** Mendukung *Layers*, *Masks*, *Adjustment Layers*, *Layer Styles*, *Type/Teks*, *Vectors*, *Brushes*, serta membaca file **PSD**.
-- **Performa Tinggi:** Dibangun murni dengan bahasa pemrograman **Rust** sehingga ringan dan responsif.
-- **100% Offline & Gratis:** Bisa digunakan langsung tanpa koneksi internet maupun biaya langganan.
-
-### Repository & Informasi
-- **Sumber Kode:** [github.com/lutfipelangi/photopelangi](https://github.com/lutfipelangi/photopelangi)
-- **Dikembangkan / Dikustomisasi oleh:** [Kios Pelangi](https://kiospelangi.com)
 
  <div align="center">
 
